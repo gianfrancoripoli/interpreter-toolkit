@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Interpreter Toolkit</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>Interpreter Toolkit</h1>
+    <p class="subtitle">English → Spanish Quick Reference</p>
+    <input type="text" id="searchBar" placeholder="Type a word to search..." autofocus />
+    <div class="filters">
+      <button class="filter-btn active" data-category="all">All</button>
+      <button class="filter-btn" data-category="insurance">Insurance</button>
+      <button class="filter-btn" data-category="banking">Banking & Fraud</button>
+      <button class="filter-btn" data-category="education">Education</button>
+    </div>
+  </header>
+
+  <main>
+    <div id="results"></div>
+    <p id="no-results" style="display:none;">No terms found. Try a different word.</p>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
